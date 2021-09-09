@@ -1,5 +1,3 @@
-# VIM handy macros
-
 # Refactor code with VSG
 run this in command mode in vim
 ```vim
